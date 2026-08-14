@@ -1,0 +1,4 @@
+Credenciales del Sistema
+
+usuario: admin@estetica.local
+contraseña: admin123
